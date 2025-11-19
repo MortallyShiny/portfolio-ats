@@ -1,0 +1,11 @@
+John Doe
+Software Developer
+
+SKILLS:
+JavaScript, React, Node.js
+
+EXPERIENCE:
+2 years as Full Stack Developer
+
+EDUCATION:
+BS Computer Science
